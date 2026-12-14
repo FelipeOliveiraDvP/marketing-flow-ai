@@ -1,0 +1,7 @@
+[mcp_servers.mantine]
+command = "npx"
+args = ["-y", "@mantine/mcp-server@9.9.1"]
+
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@0.0.87", "--browser", "chromium", "--headless", "--isolated"]

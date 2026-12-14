@@ -1,0 +1,14 @@
+schema: spec-driven
+
+context: |
+  Follow AGENTS.md and read the relevant source-of-truth documents in docs/.
+  Write OpenSpec artifacts in English. Write the PRD and user-facing UI in Brazilian Portuguese.
+  This is a neutral, navigable prototype. Derive product requirements from the PRD and approved references, and describe backend behavior through mock HTTP contracts.
+
+rules:
+  proposal:
+    - Identify affected source-of-truth documents and record material assumptions.
+  specs:
+    - Specify observable user journeys, relevant states, and mock contracts without inventing requirements.
+  tasks:
+    - Include updating affected documents in docs/ and validating the relevant journeys.

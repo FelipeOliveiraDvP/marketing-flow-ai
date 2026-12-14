@@ -1,0 +1,23 @@
+.shell {
+  --private-muted: light-dark(var(--mantine-color-gray-7), var(--mantine-color-gray-4));
+}
+
+.headerContext {
+  min-width: 0;
+}
+
+.sidebarHeading {
+  border-bottom: 1px solid var(--mantine-color-default-border);
+}
+
+.sidebarFooter {
+  border-top: 1px solid var(--mantine-color-default-border);
+}
+
+.navLink {
+  border-radius: var(--mantine-radius-default);
+}
+
+.main {
+  background: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-8));
+}

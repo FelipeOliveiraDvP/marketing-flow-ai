@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mantine": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@mantine/mcp-server@9.9.1"]
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@0.0.87", "--browser", "chromium", "--headless", "--isolated"]
+    }
+  }
+}

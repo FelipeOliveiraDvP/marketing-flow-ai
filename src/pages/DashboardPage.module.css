@@ -1,0 +1,47 @@
+.dashboard {
+  --dashboard-muted: light-dark(var(--mantine-color-gray-7), var(--mantine-color-gray-4));
+}
+
+.periodControl {
+  border: 1px solid var(--mantine-color-default-border);
+}
+
+.periodLabel[data-active] {
+  color: light-dark(var(--mantine-color-black), var(--mantine-color-white));
+}
+
+.metricIcon {
+  line-height: 0;
+}
+
+.numbers {
+  font-variant-numeric: tabular-nums;
+}
+
+.change {
+  text-transform: none;
+}
+
+.legend {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legendSwatch {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--mantine-radius-xs);
+}
+
+.tablePanel {
+  overflow: hidden;
+}
+
+.tableHead {
+  background: var(--mantine-color-default-hover);
+}
+
+.updated {
+  white-space: nowrap;
+}

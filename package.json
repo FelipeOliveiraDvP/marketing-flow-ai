@@ -1,0 +1,95 @@
+{
+  "name": "mantine-vite-template",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "husky",
+    "dev": "vp dev",
+    "build": "tsc && vp build",
+    "build:analyze": "vp build --mode analyze",
+    "preview": "vp preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "pnpm run oxlint && pnpm run stylelint",
+    "oxlint": "vp lint",
+    "stylelint": "stylelint 'src/**/*.css' --cache",
+    "format:test": "vp fmt --check",
+    "format:write": "vp fmt",
+    "vitest": "vp test run",
+    "vitest:watch": "vp test watch",
+    "test:e2e": "playwright test",
+    "knip": "knip",
+    "test": "pnpm run check && pnpm run stylelint && pnpm run knip && pnpm run vitest && pnpm run build",
+    "storybook": "storybook dev -p 6006",
+    "storybook:build": "storybook build",
+    "check": "vp check",
+    "check:fix": "vp check --fix"
+  },
+  "dependencies": {
+    "@mantine/charts": "^9.9.1",
+    "@mantine/core": "9.9.1",
+    "@mantine/dates": "^9.9.1",
+    "@mantine/form": "^9.9.1",
+    "@mantine/hooks": "9.9.1",
+    "@mantine/modals": "^9.9.1",
+    "@mantine/notifications": "^9.9.1",
+    "@tabler/icons-react": "^3.58.0",
+    "@tanstack/react-query": "^5.108.7",
+    "dayjs": "^1.11.23",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@faker-js/faker": "^10.6.0",
+    "@playwright/test": "^1.66.0",
+    "@storybook/addon-themes": "^11.0.0",
+    "@storybook/react-vite": "^11.0.0",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "^26.0.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.1",
+    "@vitejs/plugin-react": "^6.0.0",
+    "husky": "9.1.7",
+    "jsdom": "^31.0.0",
+    "knip": "^6.47.0",
+    "msw": "^3.0.10",
+    "oxc-config-mantine": "^1.0.0",
+    "postcss": "^8.5.6",
+    "postcss-preset-mantine": "1.18.0",
+    "postcss-simple-vars": "^7.0.1",
+    "rollup-plugin-visualizer": "^7.1.1",
+    "storybook": "^11.0.0",
+    "stylelint": "^18.0.0",
+    "stylelint-config-standard": "^41.0.0",
+    "typescript": "7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  },
+  "knip": {
+    "ignore": [
+      ".agents/skills/**",
+      ".claude/skills/**",
+      ".github/skills/**",
+      ".opencode/skills/**"
+    ],
+    "ignoreDependencies": [
+      "@faker-js/faker",
+      "@mantine/dates",
+      "dayjs"
+    ]
+  }
+}

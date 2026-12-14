@@ -1,0 +1,7 @@
+.error {
+  color: light-dark(var(--mantine-color-red-8), var(--mantine-color-red-3));
+}
+
+.input[aria-invalid='true'] {
+  color: var(--mantine-color-text);
+}
